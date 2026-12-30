@@ -1,0 +1,37 @@
+﻿Type,Field
+Dimension,Date
+Dimension,Campaign ID
+Dimension,Campaign Name
+Dimension,Platform
+Dimension,Campaign Source
+Dimension,Campaign Medium
+Dimension,Campaign Objective
+Dimension,Campaign Type
+Dimension,Country
+Dimension,Device
+Dimension,Audience Segment
+Dimension,Content Type
+Dimension,Ad Format
+Dimension,Landing Page
+Measure,Impressions
+Measure,Reach
+Measure,Clicks
+Measure,Sessions
+Measure,Engaged Sessions
+Measure,Events
+Measure,Page Views
+Measure,Engagements
+Measure,Likes
+Measure,Comments
+Measure,Shares
+Measure,Saves
+Measure,Video Starts
+Measure,Video Completions
+Measure,Ad Spend (INR)
+Measure,Leads
+Measure,Conversions
+Measure,Orders
+Measure,Revenue (INR)
+Measure,Starting Followers
+Measure,New Followers
+Measure,Lost Followers
